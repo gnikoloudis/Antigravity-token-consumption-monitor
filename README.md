@@ -57,7 +57,7 @@ Monitor logs in real-time as the agent works:
 
 | Argument | Type | Default | Description |
 | :--- | :---: | :---: | :--- |
-| `--logs-dir` | Path | `C:\Users\georg\.gemini\antigravity-ide\brain` | Directory containing conversation logs. |
+| `--logs-dir` | Path | `C:\Users\xxxxx\.gemini\antigravity-ide\brain` | Directory containing conversation logs. |
 | `--start-date` | Date | `None` | Filter logs starting from YYYY-MM-DD. |
 | `--end-date` | Date | `None` | Filter logs up to YYYY-MM-DD. |
 | `--chars-per-token` | Float | `3.5` | Ratio of characters per token (lower values represent higher token density). |
