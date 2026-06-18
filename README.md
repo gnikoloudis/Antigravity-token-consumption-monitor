@@ -14,7 +14,8 @@ It computes **accurate context window tokens** by simulating the chronological, 
 - **Custom Pricing Configurations**: Use pricing presets for Gemini Flash/Pro or define your own rates.
 - **Multi-Format Export**: Output structured reports to console tables, Markdown documents, or CSV sheets.
 - **Zero-Flicker Rich Terminal UI**: High-fidelity box drawing tables and layout styling.
-
+---
+<img width="995" height="508" alt="image" src="https://github.com/user-attachments/assets/31c6f801-3ae2-4523-8f67-d969a73919da" />
 ---
 
 ## Installation
